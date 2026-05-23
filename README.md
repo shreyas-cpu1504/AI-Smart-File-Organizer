@@ -40,6 +40,8 @@ SCREEENSHOTS:-
 <img width="1053" height="680" alt="image" src="https://github.com/user-attachments/assets/5a86daea-31ed-4ad1-b295-ede6d79d5410" />
 <img width="544" height="378" alt="image" src="https://github.com/user-attachments/assets/d4e50cae-8a0a-4632-a2fc-2121dab0562f" />
 <img width="1392" height="714" alt="image" src="https://github.com/user-attachments/assets/9f65f266-e3b2-47e6-8204-9fd6990bf8ac" />
+<img width="1309" height="866" alt="image" src="https://github.com/user-attachments/assets/af8af62f-9447-475a-ad47-0d38c375ac0c" />
+<img width="1258" height="420" alt="image" src="https://github.com/user-attachments/assets/b2629ab9-df7d-4002-b01d-35c49fcf13c3" />
 
 ## Future Improvements
 - OCR support for scanned documents
